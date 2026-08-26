@@ -10,7 +10,7 @@
 <h2>Preview <a href="profile about me"> Click Here</a></h2>
 <h5>for more queries or any details <a href="mailto:Leaveitelone@gmail.com">mail</a></h5><hr>
 <h4>This is the desktop view<h4>
-<img file:C:/Users/44741/OneDrive/Pictures/profilepic.jfif"><hr>
+<img src="C:/Users/44741/OneDrive/Pictures/profilepic.jfif"><hr>
 <h4>This is the Mobile view<h4>
-<img src="file:C:/Users/44741/OneDrive/Pictures/profilepic.jfif" width="250px"><hr>
-655
+<img src="C:/Users/44741/OneDrive/Pictures/profilepic.jfif" width="250px"><hr>
+
